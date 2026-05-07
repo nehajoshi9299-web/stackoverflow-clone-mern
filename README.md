@@ -1,4 +1,4 @@
-# Stack Overflow Clone 🚀
+# Stack Overflow Clone 
 
 A full-stack Stack Overflow Clone web application where users can ask questions, answer community queries, and interact with developers online.
 
@@ -8,19 +8,19 @@ A full-stack Stack Overflow Clone web application where users can ask questions,
 
 This project is inspired by the popular platform Stack Overflow. It allows users to:
 
-* Create an account and login
-* Ask technical questions
-* Answer questions posted by others
-* Browse community questions
-* Manage user authentication
-* Interact in a developer community environment
+- Create an account and login
+- Ask technical questions
+- Answer questions posted by others
+- Browse community questions
+- Manage user authentication
+- Interact in a developer community environment
 
 The project is built using the MERN Stack:
 
-* MongoDB
-* Express.js
-* React.js
-* Node.js
+- MongoDB
+- Express.js
+- React.js
+- Node.js
 
 ---
 
@@ -28,19 +28,19 @@ The project is built using the MERN Stack:
 
 ## Frontend
 
-* React.js
-* Redux
-* React Router DOM
-* Axios
+- React.js
+- Redux
+- React Router DOM
+- Axios
 
 ## Backend
 
-* Node.js
-* Express.js
-* MongoDB
-* Mongoose
-* JWT Authentication
-* bcryptjs
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- bcryptjs
 
 ---
 
@@ -78,27 +78,21 @@ stackoverflow-clone/
 
 ## 1️⃣ Clone Repository
 
-```bash
 git clone <your-github-repo-link>
-```
 
 ---
 
 ## 2️⃣ Install Frontend Dependencies
 
-```bash
 cd client
 npm install
-```
 
 ---
 
 ## 3️⃣ Install Backend Dependencies
 
-```bash
 cd server
 npm install
-```
 
 ---
 
@@ -113,63 +107,43 @@ PORT=5000
 CONNECTION_URL=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
-
 ---
 
 ## 5️⃣ Run Backend Server
 
-```bash
 cd server
 npm start
-```
 
 ---
 
 ## 6️⃣ Run Frontend
 
-```bash
 cd client
 npm start
-```
 
 ---
 
 # 📸 Screenshots
 
-Add screenshots of:
-
-* Home Page
-* Login Page
-* Ask Question Page
-* Question Details Page
-* User Dashboard
-
-Example:
-
-```md
-## Home Page
-![Home Page](./screenshots/home.png)
-```
-
-Create a folder named `screenshots` in your repository and upload your images there.
+Project screenshots will be added soon.
 
 ---
 
 # 🔐 Authentication Used
 
-* JWT (JSON Web Token)
-* Password Hashing using bcryptjs
+- JWT (JSON Web Token)
+- Password Hashing using bcryptjs
 
 ---
 
 # 🌐 Future Improvements
 
-* Voting System
-* Tags & Categories
-* User Profiles
-* Dark Mode
-* Notifications
-* Rich Text Editor
+- Voting System
+- Tags & Categories
+- User Profiles
+- Dark Mode
+- Notifications
+- Rich Text Editor
 
 ---
 
@@ -177,7 +151,9 @@ Create a folder named `screenshots` in your repository and upload your images th
 
 ## Neha Joshi
 
-* GitHub: Add your GitHub profile link
-* LinkedIn: Add your LinkedIn profile link
+- GitHub: https://github.com/your-github-username
+- LinkedIn: Add your LinkedIn profile link
 
 ---
+
+This project is created for learning and educational purposes.
